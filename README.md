@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Javlonbek 👋
 
-<!--
-**JavlonbekToshmuxammatov/JavlonbekToshmuxammatov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior DevOps / Cloud Engineer based in Tashkent, Uzbekistan.
 
-Here are some ideas to get you started:
+## What I work with
+- Containers orchestration tools: Kubernetes
+- Containers: Docker, Docker Compose
+- CI/CD: GitHub Actions
+- Web: Nginx
+- IaC: Terraform (learning)
+- Linux, Git, Bash
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Featured project
+
+[my-devops-project](https://github.com/JavlonbekToshmuxammatov/my-devops-project):
+Flask API with Docker, Nginx reverse proxy and a full CI/CD pipeline.
+
+## Learning
+
+KodeKloud (DevOps/Cloud) and Boot.dev
+
+## Contact
+
+- LinkedIn: www.linkedin.com/in/javlonbek-toshmuxammatov-5498173a5
+- Email: toshmuxammatovj@gmail.com
