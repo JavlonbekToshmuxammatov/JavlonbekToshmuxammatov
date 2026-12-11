@@ -3,7 +3,7 @@
 Junior DevOps / Cloud Engineer based in Tashkent, Uzbekistan.
 
 ## What I work with
-- Containers orchestration tools: Kubernetes
+- Container orchestration tools: Kubernetes
 - Containers: Docker, Docker Compose
 - CI/CD: GitHub Actions
 - Web: Nginx
